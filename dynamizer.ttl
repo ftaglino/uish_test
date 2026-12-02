@@ -9,7 +9,7 @@
 @prefix time: <http://www.w3.org/2006/time#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://dataset-dl.liris.cnrs.fr/rdf-owl-urban-data-ontologies/Ontologies/CityGML/3.0/dynamizer> a owl:Ontology ;
+<https://raw.githubusercontent.com/ftaglino/uish_test/refs/heads/main/dynamizer> a owl:Ontology ;
     rdfs:label "Dynamizer"@en ;
     owl:imports <http://www.w3.org/2006/time>,
         <http://www.opengis.net/ont/gml>,
