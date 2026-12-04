@@ -19,7 +19,7 @@
 <http://shapechange.net/resources/ont/base#value>
 a owl:DatatypeProperty ;
     rdfs:label "Measure value"@en ;
-    rdfs:domain Measure ;
+    rdfs:domain <http://shapechange.net/resources/ont/base#Measure> ;
     rdfs:range xsd:string ;
     skos:definition "A text representation of a measure value. The decimal value is followed by a space and the unit of the measure."@en .
 
