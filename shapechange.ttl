@@ -16,6 +16,14 @@
   skos:prefLabel "measure"@en ;
   skos:definition "A text representation of a measure value. The decimal value is followed by a space and the unit of the measure." .
 
+<http://shapechange.net/resources/ont/base#value>
+a owl:DatatypeProperty ;
+    rdfs:label "Measure value"@en ;
+    rdfs:domain Measure ;
+    rdfs:range xsd:string ;
+    skos:definition "A text representation of a measure value. The decimal value is followed by a space and the unit of the measure."@en .
+
+
 <http://shapechange.net/resources/ont/base#Sign>
   a rdfs:Datatype ;
 #  iso19150-2:isEnumeration true ;
